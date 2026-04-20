@@ -1,0 +1,15 @@
+int a, b, c, d;
+float x;
+
+a = 5;
+b = 8;
+c = 9;
+d = a + b * c;
+
+x = 3.14;
+
+int result;
+result = (a + b) * c - d;
+
+a > b;
+a == 5;
